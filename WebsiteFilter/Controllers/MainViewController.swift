@@ -12,13 +12,11 @@ class MainViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        view.backgroundColor = .red
     }
 
 
 }
 
 #Preview {
-    let vc = MainViewController()
-    
+    MainViewController()
 }
