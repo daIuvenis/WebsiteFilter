@@ -30,7 +30,7 @@ class FilterTableViewController: UITableViewController {
         }
         
         tableView.register(UITableViewCell.self, forCellReuseIdentifier: "cell")
-
+        
     }
     
     @objc func addFilterButtonTapped() {

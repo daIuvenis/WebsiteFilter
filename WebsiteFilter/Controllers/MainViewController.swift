@@ -140,7 +140,7 @@ class MainViewController: UIViewController{
             navigationView.leadingAnchor.constraint(equalTo: view.leadingAnchor),
             navigationView.trailingAnchor.constraint(equalTo: view.trailingAnchor),
             navigationView.heightAnchor.constraint(equalToConstant: 55),
-            ])
+        ])
         
         backButton.translatesAutoresizingMaskIntoConstraints = false
         backButton.addTarget(self, action: #selector (goBackTapped), for: .touchUpInside)
